@@ -1,5 +1,0 @@
-
-User-agent: *
-Allow: /
-
-Sitemap: https://small-dust-f34e.katona-matyas.workers.dev/sitemap.xml
